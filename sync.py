@@ -5,7 +5,7 @@ from datetime import datetime, timezone
 
 SOURCE_URL = (
     "https://raw.githubusercontent.com/"
-    "daguanjian/tv-m3u8/main/korea.m3u8"
+    "daguanjian/tv-m3u8/main/korea2.m3u8"
 )
 
 OUTPUT_FILE = Path("korea.m3u")
