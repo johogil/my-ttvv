@@ -16,11 +16,12 @@
 将下面的地址复制到 IPTV 播放器中：
 
 text
-https://johogil.github.io/my-iptv/korea.m3u
+https://raw.githubusercontent.com/johogil/my-ttvv/main/korea.m3u8
+https://raw.githubusercontent.com/johogil/my-ttvv/main/korea2.m3u8
 
 🌐 在线订阅主页
 text
-https://johogil.github.io/my-iptv/
+https://github.com/johogil/my-ttvv
 
 ⚙️ 自动更新机制
 
@@ -95,5 +96,3 @@ GitHub Pages 发布和缓存刷新可能需要一定时间。
 上游数据及播放地址的版权、合法性和可用性由相应资源提供方负责。使用者应自行确认资源的授权情况，并遵守适用法律法规。
 
 Powered by GitHub Actions & GitHub Pages
-
-数据来源：daguanjian/tv-m3u8
