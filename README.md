@@ -3,13 +3,21 @@
 基于 GitHub Actions + GitHub Pages 的韩国 IPTV M3U 自动同步项目。
 
 ✨ 项目功能
+
 🔄 每 24 小时自动同步一次上游 M3U 文件
+
 📡 自动获取最新韩国 IPTV 播放列表
+
 📁 自动生成标准 .m3u 文件
+
 🚀 使用 GitHub Pages 发布订阅地址
+
 ⚡ 支持 GitHub Actions 手动更新
+
 💰 无需购买服务器，使用 GitHub 免费服务即可部署
+
 📺 M3U 订阅地址
+
 
 将下面的地址复制到 IPTV 播放器中：
 
