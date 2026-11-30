@@ -2,8 +2,6 @@
 
 基于 GitHub Actions + GitHub Pages 的韩国 IPTV M3U 自动同步项目。
 
-自动获取 daguanjian/tv-m3u8 项目中的韩国频道列表，并生成可供 IPTV 播放器使用的网络订阅地址。
-
 ✨ 项目功能
 🔄 每 24 小时自动同步一次上游 M3U 文件
 📡 自动获取最新韩国 IPTV 播放列表
@@ -15,12 +13,12 @@
 
 将下面的地址复制到 IPTV 播放器中：
 
-text
 https://raw.githubusercontent.com/johogil/my-ttvv/main/korea.m3u8
+
 https://raw.githubusercontent.com/johogil/my-ttvv/main/korea2.m3u8
 
 🌐 在线订阅主页
-text
+
 https://github.com/johogil/my-ttvv
 
 ⚙️ 自动更新机制
@@ -35,52 +33,8 @@ https://github.com/johogil/my-ttvv
 输出格式	M3U
 发布方式	GitHub Pages
 
-当上游文件发生变化时，自动更新仓库中的 korea.m3u。
+自动更新仓库中的 korea.m3u。
 
-🔧 手动更新
-
-如果需要立即更新：
-
-打开 GitHub 仓库。
-进入 Actions。
-选择 Auto Update Korea M3U。
-点击 Run workflow。
-等待任务执行完成。
-
-看到绿色勾号代表任务成功。
-
-🚀 部署方法
-1. 创建 GitHub 仓库
-
-创建一个名为 my-iptv 的公开仓库。
-
-2. 上传项目文件
-
-将本项目中的文件上传至仓库，并保持目录结构不变。
-
-3. 开启 GitHub Actions
-
-进入仓库的 Actions 页面，允许工作流运行。
-
-4. 开启 GitHub Pages
-
-进入：
-
-Settings → Pages
-
-设置：
-
-Source：Deploy from a branch
-Branch：main
-Folder：/ (root)
-
-保存即可。
-
-5. 首次同步
-
-进入 Actions，手动执行一次 Auto Update Korea M3U。
-
-等待同步成功后，即可使用自己的 M3U 订阅地址。
 
 ⚠️ 注意事项
 本项目只负责同步和发布 M3U 播放列表，不提供电视直播信号。
