@@ -4,53 +4,121 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>韩国 IPTV M3U 订阅</title>
+<title>韩国 IPTV 订阅中心</title>
 <style>
+* {
+  box-sizing: border-box;
+}
+
 body {
+  margin: 0;
+  padding: 30px 15px;
   background: #101827;
   color: white;
   font-family: Arial, sans-serif;
-  text-align: center;
-  padding: 50px 15px;
 }
+
 .container {
-  max-width: 600px;
-  margin: auto;
-  background: #1e293b;
-  padding: 25px;
-  border-radius: 15px;
+  max-width: 650px;
+  margin: 30px auto;
 }
-a, button {
-  display: inline-block;
-  margin: 10px;
-  padding: 12px 20px;
-  border: 0;
+
+.card {
+  background: #1e293b;
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 18px;
+}
+
+h1 {
+  text-align: center;
+}
+
+h3 {
+  color: #60a5fa;
+}
+
+.url {
+  padding: 12px;
+  background: #0f172a;
+  border-radius: 8px;
+  word-break: break-all;
+  font-size: 13px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border: none;
   border-radius: 8px;
   background: #1685ef;
   color: white;
-  text-decoration: none;
+  font-size: 15px;
   cursor: pointer;
+}
+
+a {
+  color: #60a5fa;
+}
+
+.footer {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 12px;
+  margin-top: 30px;
 }
 </style>
 </head>
+
 <body>
 <div class="container">
-  <h2>🇰🇷 韩国 IPTV 订阅</h2>
-  <p>GitHub 自动同步 M3U 播放列表</p>
-  <p>
-    <a href="./korea.m3u">打开 M3U 文件</a>
-  </p>
-  <button onclick="copyUrl()">复制订阅地址</button>
-  <p id="status"></p>
+
+<h1>🇰🇷 韩国 IPTV 订阅中心</h1>
+
+<div class="card">
+  <h3>DIYP 影音订阅</h3>
+  <p>仅包含 M3U8 播放地址</p>
+  <div class="url" id="url1"></div>
+  <button onclick="copyUrl('url1')">
+    复制 DIYP 订阅地址
+  </button>
+  <p><a href="./korea.m3u8">直接打开播放列表</a></p>
 </div>
+
+<div class="card">
+  <h3>标准 M3U 订阅</h3>
+  <p>支持 M3U8、PHP 和 channel 参数地址</p>
+  <div class="url" id="url2"></div>
+  <button onclick="copyUrl('url2')">
+    复制标准 M3U 订阅地址
+  </button>
+  <p><a href="./korea2.m3u8">直接打开播放列表</a></p>
+</div>
+
+<div class="footer">
+  GitHub Actions 自动同步 · 每日更新
+</div>
+
+</div>
+
 <script>
-function copyUrl() {
-  const url = new URL("korea.m3u", location.href).href;
-  navigator.clipboard.writeText(url).then(() => {
-    document.getElementById("status").innerText =
-      "复制成功：" + url;
+const url1 = new URL("korea.m3u8", location.href).href;
+const url2 = new URL("korea2.m3u8", location.href).href;
+
+document.getElementById("url1").textContent = url1;
+document.getElementById("url2").textContent = url2;
+
+function copyUrl(id) {
+  const text = document.getElementById(id).textContent;
+
+  navigator.clipboard.writeText(text).then(() => {
+    alert("订阅地址复制成功！");
+  }).catch(() => {
+    prompt("请手动复制地址：", text);
   });
 }
 </script>
+
 </body>
 </html>
